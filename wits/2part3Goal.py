@@ -30,7 +30,7 @@ with mujoco.viewer.launch_passive(env.model, env.data) as viewer:
     print("steering =", action[1])
 
     for _ in range(250):
-        # 5 secunde 
+        # 5 seconds 
         observation, reward, terminated, truncated, info = env.step(action)
 
         viewer.sync()
