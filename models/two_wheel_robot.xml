@@ -67,7 +67,7 @@
                        type="hinge"
                        pos="0 0 0"
                        axis="0 0 1"
-                       range="-35 35"
+                       range="-30 30"
                        limited="true"
                        damping="0.5"/>
 
@@ -108,7 +108,7 @@
                                    type="hinge"
                                    pos="0 0 0"
                                    axis="0 0 1"
-                                   range="-35 35"
+                                   range="-30 30"
                                    limited="true"
                                    damping="0.5"/>
 
@@ -180,13 +180,13 @@
                   joint="steer_left_joint"
                   kp="50"
                   ctrllimited="true"
-                  ctrlrange="-0.6109 0.6109"/>
+                  ctrlrange="-0.5236 0.5236"/>
 
         <position name="steer_right"
                   joint="steer_right_joint"
                   kp="50"
                   ctrllimited="true"
-                  ctrlrange="-0.6109 0.6109"/>
+                  ctrlrange="-0.5236 0.5236"/>
 
     </actuator>
 
